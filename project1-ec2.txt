@@ -6,9 +6,9 @@
     <title>Welcome to Fortune Cloud Technologies Project</title>
     <style>
         body, html {
-            margin: 0;
-            padding: 0;
-            width: 100%;
+            margin: 10;
+            padding: 10;
+            width: 50%;
             height: 100%;
             display: flex;
             justify-content: center;
