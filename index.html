@@ -1,11 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>AWS Employee Management</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
+<h1>Employee Management System</h1>
+
+<div class="container">
+
+    <h2>Add Employee</h2>
+
+    <input id="name" placeholder="Employee Name">
+    <input id="email" placeholder="Email">
+    <input id="department" placeholder="Department">
+
+    <button onclick="addEmployee()">Add Employee</button>
+
+    <h2>Employee List</h2>
+
+    <button onclick="loadEmployees()">Refresh</button>
+
+    <div id="employees"></div>
+
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
